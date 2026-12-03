@@ -1,5 +1,5 @@
 {
-  "version": "v4.8.0",
+  "version": "v4.9.0",
   "targets": [
     {
       "root": "plugins/laighthouse-agency",
