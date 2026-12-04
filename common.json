@@ -1,5 +1,5 @@
 {
-  "version": "v5.0.2",
+  "version": "v5.1.0",
   "targets": [
     {
       "root": "plugins/laighthouse-agency",
@@ -13,6 +13,7 @@
         "skills/media-mix-backtest-check",
         "skills/app-guide",
         "skills/owned-media-metrics",
+        "skills/mix-upload",
         "hooks/save_responses.py",
         "hooks/capture_ad_performance.py",
         "skills/overall-summary",
