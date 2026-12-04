@@ -55,14 +55,14 @@
 
 ## 의존: 자유 입력 디멘션 (report-backend 다른 작업)
 
-report-backend 에서 "디멘션 키는 ELT 가 주는 것(`available_dimensions`)만" 원칙을 풀어, 키를 자유 글자로 넣을 수 있게 하는 작업이 진행 중이다. 이 설계는 그 작업을 전제로 한다. 아래는 **가정**이며, 그 작업의 실제 계약이 나오면 맞춰 고친다.
+report-backend 에서 "디멘션 키는 ELT 가 주는 것(`available_dimensions`)만" 원칙을 풀어, 키를 자유 글자로 넣을 수 있게 했다(브랜치 `feat/freeDimensionKeys`). 확정된 계약:
 
-- `plan_monthly_target_import` 의 `dimension_keys` 에 `available_dimensions` 밖의 글자(예: "상품", "소재구분")를 넣을 수 있다. 한 달 안에서 ELT 키와 자유 키를 섞을 수 있다.
-- 자유 키의 값은 마트에 없는 것이 정상이므로 "마트 집행 없음"으로 보지 않고, 그 때문에 기본 해제하지도 않는다(아니면 빈 달 업로드에서 모든 줄이 해제된다).
-- `get_monthly_target_grid` 가 그 달 키 중 어느 것이 자유 키인지 알려 준다(승인 화면 · 스킬 둘 다 필요).
-- 자유 키 세그먼트는 실적과 자동으로 이어지지 않는다(달성률 연결은 그 작업의 몫).
-
-이 가정이 틀리면 바뀌는 곳: 스킬 3·5단계(키 고르기), 승인 화면의 배지·기본 체크.
+- `plan_monthly_target_import` 의 `dimension_keys` 에 `available_dimensions` 밖의 글자(예: "상품", "소재구분")를 넣을 수 있다. 한 달 안에서 ELT 키와 자유 키를 섞을 수 있다. 저장할 때 키를 마트와 대조하지 않는다.
+- 키 규칙: 앞뒤 공백 제거, 1~64자(한글 가능), 한 달 최대 8개, 대소문자 무시 중복 금지, `media`·`date` 금지.
+- `get_monthly_target_grid` 응답과 `plan_monthly_target_import` 결과에 `free_dimension_keys: list[str] | null` — 그 달 키 중 마트가 주지 않는 키. 마트 키 목록을 못 읽으면 `null` 이고, 이때 서버는 값 판정(마트 집행 없음)을 하지 않는다.
+- 자유 키의 값은 `unknown_dimensions` 에 들어가지 않고 `default_selected` 에 영향이 없다(빈 달 업로드에서 정상 줄은 기본 체크).
+- 자유 키에 `list_monthly_target_dimension_values` 를 부르면 빈 목록이다. 값은 파일 글자 그대로 쓴다.
+- 자유 키 세그먼트는 실적과 이어지지 않는다(예산·목표만, 달성률 없음).
 
 ## 승인 화면에서 자유 입력 디멘션 다루기
 
