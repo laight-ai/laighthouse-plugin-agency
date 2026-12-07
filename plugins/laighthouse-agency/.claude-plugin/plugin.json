@@ -1,6 +1,6 @@
 {
   "name": "laighthouse-agency",
-  "version": "1.34.0",
+  "version": "1.35.0",
   "description": "대행사 양식 보고서 플러그인 — MCP 연동 데이터로 종합 리포트(Comment·Summary·세부 표·Campaign History·Mix 계획표, HTML + 엑셀, 섹션별 하위 스킬 포함)와 Daily·Weekly·Monthly 보고서를 만듭니다. 외부 요인(네이버 검색량·뉴스·블로그, 서울 날씨) 보고서, 썸네일을 담은 소재 성과 보고서, 다음 달 매체별 예산 계획(사용자 피드백 반영), 과거 예산안의 백테스트 타당성 점검 보고서도 만들고, 자사 매체(TikTok·YouTube·Instagram·Facebook)에서 수집 중인 오가닉 지표 목록을 보여 줍니다. 대행사 미디어 믹스 엑셀로 브랜드의 월 예산·목표를 채우고, 승인 화면에서 확인한 뒤 저장합니다(믹스 업로드). 어떤 브랜드에도 동작합니다.",
   "author": {
     "name": "LaightAI"
