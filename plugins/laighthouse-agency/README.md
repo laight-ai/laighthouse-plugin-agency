@@ -25,6 +25,7 @@
 | 스킬 | nextmonth-budget-planning | 다음 달 예산 계획(HTML 보고서 + 채팅 평가) — 기준 달 실적 · 예산안 제안 · 피드백 반영 배분 비교, 사용자 피드백 반영 · 되돌리기, Claude 가 SKILL.md 의 뼈대대로 직접 작성 |
 | 스킬 | mix-upload | 믹스 업로드 — 대행사 미디어 믹스 엑셀을 읽어 월 예산·목표를 채운다. `plan_monthly_target_import`로 승인 화면을 띄우고, 저장은 사용자가 화면에서 저장 버튼을 누를 때만 |
 | 스킬 | media-mix-backtest-check | 예산안 백테스트 타당성 점검(HTML) — 과거 달 예산안을 그 시점 데이터로 다시 계산해 효율 추세 · 평소 월간 변동 폭 · 작년 흐름에 비춰 판정, 성과 검증 아님 |
+| 스킬 | midmonth-budget-adjustment | 월중 예산 조정(HTML) — 이번 달 남은 날의 예산을 매체별로 다시 배분하고, 월말 예상 성과(오차 범위) · 목표에 필요한 예산 범위 · 매체별 이번 달 성과 수준을 보인다 |
 | 스킬 | app-guide | 라이트하우스 웹 화면(app.laight.ai) 사용법 — 메뉴 위치, 매체 연동·파일 업로드·목표 설정 등 순서 안내(데이터 조회 없음) |
 | 스킬 | owned-media-metrics | 매체(TikTok·YouTube·Instagram·Facebook)별 수집 중인 오가닉 지표 목록 — 묶음 · 수집 방식 · 값 표를 채팅에 보여 준다(데이터 조회 없음) |
 | 스킬 | ad-preview-links | 광고 미리보기 링크 — 브랜드 광고의 Meta 공유 링크·Google Ads 미리보기 링크를 광고별 표로 채팅에 보여 준다(`get_ad_preview_links`) |

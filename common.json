@@ -1,5 +1,5 @@
 {
-  "version": "v6.3.0",
+  "version": "v6.4.0",
   "targets": [
     {
       "root": "plugins/laighthouse-agency",
@@ -11,6 +11,7 @@
         "skills/weather-impact",
         "skills/nextmonth-budget-planning",
         "skills/media-mix-backtest-check",
+        "skills/midmonth-budget-adjustment",
         "skills/app-guide",
         "skills/owned-media-metrics",
         "skills/mix-upload",
