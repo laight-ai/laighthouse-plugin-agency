@@ -57,6 +57,7 @@ SHARED_FILES = {
     "owned-media-metrics": (),
     "mix-upload": (),
     "ad-preview-links": (),
+    "campaign-budget-direction": ("assets/saved_responses.py",),   # 저장 응답을 읽는다
 }
 # overall-summary-* 하위 스킬: overall-summary의 스크립트·문서를 자기 폴더로 넣는다
 OVERALL_SUBSKILLS = ("overall-summary-comment", "overall-summary-history", "overall-summary-mix",
