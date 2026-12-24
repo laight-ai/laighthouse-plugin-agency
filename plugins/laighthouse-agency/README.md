@@ -28,7 +28,7 @@
 | 스킬 | midmonth-budget-adjustment | 월중 예산 조정(HTML) — 이번 달 남은 날의 예산을 매체별로 다시 배분하고, 월말 예상 성과(오차 범위) · 목표에 필요한 예산 범위 · 매체별 이번 달 성과 수준을 보인다 |
 | 스킬 | app-guide | 라이트하우스 웹 화면(app.laight.ai) 사용법 — 메뉴 위치, 매체 연동·파일 업로드·목표 설정 등 순서 안내(데이터 조회 없음) |
 | 스킬 | owned-media-metrics | 매체(TikTok·YouTube·Instagram·Facebook)별 수집 중인 오가닉 지표 목록 — 묶음 · 수집 방식 · 값 표를 채팅에 보여 준다(데이터 조회 없음) |
-| 스킬 | campaign-budget-direction | 캠페인 예산 방향(HTML) — 캠페인 하나의 과거 일별 실적으로 예산을 늘리는 쪽 · 줄이는 쪽 · 마진에 따라 다름 · 시험 제안 가운데 하나와 다음 변경폭을 알리고 광고비–ROAS 산점도를 보여 준다(`get_campaign_budget_direction`) |
+| 스킬 | campaign-budget-direction | 캠페인 예산 방향(HTML) — 캠페인 하나의 과거 일별 실적으로 예산을 늘리는 쪽 · 줄이는 쪽 · 판단 보류 가운데 하나와 다음 변경폭을 알리고 광고비–ROAS 산점도를 보여 준다(`get_campaign_budget_direction`) |
 | 스킬 | ad-preview-links | 광고 미리보기 링크 — 브랜드 광고의 Meta 공유 링크·Google Ads 미리보기 링크를 광고별 표로 채팅에 보여 준다(`get_ad_preview_links`) |
 | 스킬 | skill-catalog | 라이트하우스 스킬 목록(이름·명령어·설명·요청 예시)을 채팅에 표로 보여 준다 — "스킬 목록", "어떤 스킬 있어" |
 
